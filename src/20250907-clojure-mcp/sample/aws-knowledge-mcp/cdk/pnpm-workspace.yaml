@@ -1,5 +1,6 @@
 allowBuilds:
-  "@parcel/watcher": true
-  unrs-resolver: true
+  '@parcel/watcher': true
+
 overrides:
-  minimatch: ^11.0.1
+  glob: '>=14.0.6'
+  minimatch: '>=11.0.10'
