@@ -8,6 +8,18 @@
 $ pnpm -C cdk i
 ```
 
+## Test
+
+```
+$ make -C cdk test
+```
+
+`cdk/bin` and `cdk/lib` contain compiled JavaScript. Regenerate it after editing the TypeScript sources.
+
+```
+$ make -C cdk build
+```
+
 ## Deploy
 
 ```

@@ -8,9 +8,23 @@
 
 <h1>deck-src</h1>
 
-Source files for presentations managed with [deck](https://github.com/conao3/deck), a CLI tool for creating Google Slides from Markdown.
+Source files for presentations managed with [deck](https://github.com/k1LoW/deck), a CLI tool for creating Google Slides from Markdown.
 
 ## Getting Started
+
+### Prerequisites
+
+The flake provides the `deck` command:
+
+```sh
+nix develop
+```
+
+`deck` needs Google API credentials. Follow the [deck setup guide](https://github.com/k1LoW/deck#setup), then verify the configuration:
+
+```sh
+deck doctor
+```
 
 ### Creating a New Presentation
 
@@ -25,8 +39,8 @@ Source files for presentations managed with [deck](https://github.com/conao3/dec
 2. **Create the project directory**
 
    ```sh
-   mkdir src/${NAME}
-   cd src/${NAME}
+   mkdir "src/${NAME}"
+   cd "src/${NAME}"
    ```
 
 3. **Create your Markdown source file**
@@ -38,7 +52,7 @@ Source files for presentations managed with [deck](https://github.com/conao3/dec
 4. **Generate a new slide deck on Google Drive**
 
    ```sh
-   deck new main.md --base ${BASE_PRESENTATION_ID} --folder-id ${GDRIVE_FOLDER_ID} --title ${NAME}.deck
+   deck new main.md --base "${BASE_PRESENTATION_ID}" --folder-id "${GDRIVE_FOLDER_ID}" --title "${NAME}.deck"
    ```
 
 5. **Open the presentation in your browser**

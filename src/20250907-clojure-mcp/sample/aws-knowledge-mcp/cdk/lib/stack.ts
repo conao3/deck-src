@@ -1,3 +1,4 @@
+import * as path from "node:path";
 import * as cdk from "aws-cdk-lib";
 import * as lambda from "aws-cdk-lib/aws-lambda";
 import { Construct } from "constructs";
@@ -13,11 +14,11 @@ export class Stack extends cdk.Stack {
 
     const prefix = `${props.environment}-${props.project}`;
 
-    const helloLambda = new lambda.Function(this, "HelloLambda", {
+    new lambda.Function(this, "HelloLambda", {
       functionName: `${prefix}-hello-lambda`,
       runtime: lambda.Runtime.PYTHON_3_14,
       handler: "handler.lambda_handler",
-      code: lambda.Code.fromAsset("../lambda"),
+      code: lambda.Code.fromAsset(path.join(__dirname, "../../lambda")),
     });
   }
 }

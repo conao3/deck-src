@@ -1,6 +1,8 @@
+PORT ?= 16234
+
 .PHONY: repl
 repl:
-	clojure -M:dev:repl
+	clojure -M:dev:repl --port $(PORT)
 
 .PHONY: test
 test:

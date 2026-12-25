@@ -64,13 +64,13 @@ Claude開発企業のAnthropicにより、2024/11に発表。急速にAI分野�
 
 # MCPの機能
 
-## MCPは外部ツールの機能をPrompts, Resouses, Toolsとして提供する
+## MCPは外部ツールの機能をPrompts, Resources, Toolsとして提供する
 
 - Prompts
   - ユーザー主導; 再利用可能な(動的な)プロンプトを提供する
 - Tools
   - モデル主導; ユーザーの要求に適しているツールを発見し、利用する (副作用を含みうる)
-- Resouces
+- Resources
   - アプリケーション主導; URIで一意に特定できる情報を、モデルに提供する (読み取り専用)
 
 ---
@@ -190,7 +190,7 @@ Claude開発企業のAnthropicにより、2024/11に発表。急速にAI分野�
 
 - MCPとは
   - LLM(AIアプリケーション)と外部ツールの通信のプロトコル
-  - 外部ツールの機能をPrompts, Resouses, Toolsとして提供する
+  - 外部ツールの機能をPrompts, Resources, Toolsとして提供する
 - MCPの利用方法
   - 通信経路はstdio、SSE(Server-Sent Events)、HTTPが利用できる
   - HTTPでMCPサーバーが提供されているととても簡単

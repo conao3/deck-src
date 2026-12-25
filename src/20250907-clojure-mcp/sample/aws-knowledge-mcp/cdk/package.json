@@ -1,6 +1,7 @@
 {
   "name": "cdk-lambda-hello",
   "version": "0.1.0",
+  "private": true,
   "packageManager": "pnpm@12.9.0",
   "bin": {
     "cdk-lambda-hello": "bin/cdk-lambda-hello.js"

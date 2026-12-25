@@ -8,7 +8,7 @@
 
 - MCPとは
   - LLM(AIアプリケーション)と外部ツールの通信のプロトコル
-  - 外部ツールの機能をPrompts, Resouses, Toolsとして提供する
+  - 外部ツールの機能をPrompts, Resources, Toolsとして提供する
 - MCPの利用方法
   - 通信経路はstdio、SSE(Server-Sent Events)、HTTPが利用できる
   - HTTPでMCPサーバーが提供されているととても簡単

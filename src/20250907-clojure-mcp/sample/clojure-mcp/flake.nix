@@ -28,6 +28,7 @@
             packages = with pkgs; [
               graalvmPackages.graalvm-ce
               (clojure.override { jdk = graalvmPackages.graalvm-ce; })
+              clj-kondo
               clojure-lsp
               nodejs_latest
             ];
