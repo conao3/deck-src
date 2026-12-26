@@ -1,0 +1,21 @@
+Base 43d66c89ceb203f767423dc384b72485e95cf09d
+Root flake (x86_64-linux, aarch64-darwin)
+  packages.default supplies upstream deck 1.24.8
+  devShells.default supplies deck and Go
+
+src/20250907-clojure-mcp/sample/clojure-mcp
+  conao3.mcp-sample/hello [] -> "Hello, MCP Test!" (calls log/info)
+  conao3.mcp-sample/clojure-version-number [] -> running Clojure version string
+  make repl [PORT=16234], test, lint, update
+  .mcp.json invokes clojure -X:mcp :port 16234 :project-dir . (user alias)
+  flake packages.default = pkgs.hello, devShells.default
+
+src/20250907-clojure-mcp/sample/aws-knowledge-mcp
+  flake devShells.default
+  cdk/ Make targets test, build
+  private package bin cdk-lambda-hello -> bin/cdk-lambda-hello.js
+  CDK app bin/cdk-lambda-hello.ts creates dev-mcptest-stack
+  lib/stack exports StackProps extends cdk.StackProps { environment: string, project: string }
+  lib/stack exports Stack extends cdk.Stack (scope: Construct, id: string, props: StackProps)
+  HelloLambda -> <environment>-<project>-hello-lambda, python3.14, handler.lambda_handler
+  lambda/handler.py lambda_handler(event, context) -> {"statusCode": 200, "body": "hello, lambda"}

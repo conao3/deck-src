@@ -1,0 +1,70 @@
+{
+  "base": "43d66c89ceb203f767423dc384b72485e95cf09d",
+  "method": "Codex Cloud VM, Python perf_counter around each fresh make process with captured output. Dependencies installed before timing. Runs sequential within each suite. Suites and setup tasks overlap, so timings include contention.",
+  "suites": [
+    {
+      "directory": "src/20250907-clojure-mcp/sample/aws-knowledge-mcp/cdk",
+      "tools": "Node 24.22.3, pnpm 11.25.0 (manifest specifies 12.9.0), Jest 30.5.2, frozen lockfile",
+      "command": "make test",
+      "tests_per_run": 2,
+      "wall_seconds": [
+        27.257879,
+        14.137967,
+        13.555524,
+        17.097856,
+        17.566391,
+        14.198766,
+        15.00224,
+        28.864043,
+        27.914838,
+        26.802749
+      ],
+      "median_seconds": 17.3321235,
+      "exit_codes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "flaky_tests_observed": []
+    },
+    {
+      "directory": "src/20250907-clojure-mcp/sample/clojure-mcp",
+      "tools": "OpenJDK 21.0.13, CLI 1.12.0.1530, Clojure 1.12.8, Kaocha 1.91.1392",
+      "command": "make test",
+      "tests_per_run": 2,
+      "wall_seconds": [
+        10.407759,
+        17.243673,
+        8.486116,
+        12.840524,
+        11.104253,
+        7.998953,
+        12.572616,
+        9.062448,
+        7.173122,
+        7.059687
+      ],
+      "median_seconds": 9.7351035,
+      "exit_codes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "flaky_tests_observed": []
+    }
+  ]
+}
